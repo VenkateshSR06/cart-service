@@ -57,4 +57,9 @@ public class CartController {
         }
         return null;
     }
+
+    @GetMapping("/health")
+    public String healthCheck(){
+        return "Cart service running successfully";
+    }
 }
